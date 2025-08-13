@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduClix | Premium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <style>
+    .premium-container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+      text-align: center;
+    }
+    .premium-features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .feature-card {
+      background: #f5f7ff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.3);
+    }
+    .feature-card h3 {
+      color: #2563eb;
+      margin-bottom: 0.7rem;
+      font-weight: 700;
+    }
+    .feature-card p {
+      color: #444;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+    .subscribe-btn {
+      display: inline-block;
+      margin-top: 3rem;
+      background: #2563eb;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+    .subscribe-btn:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EduClix</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="discussion.html">Discussion</a>
+      <a href="premium.html" class="active">Premium</a>
+      <a href="signup.html" class="signup-btn">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="premium-container">
+    <h2>Premium Resources</h2>
+    <p>Unlock exclusive content and tools designed to boost your academic and career success.</p>
+
+    <div class="premium-features">
+      <div class="feature-card">
+        <h3>📄 Placement Materials</h3>
+        <p>Curated interview questions, company-wise placement papers, and tips from top recruiters.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🧠 Aptitude Prep</h3>
+        <p>Practice quizzes, timed tests, and detailed explanations to sharpen your problem-solving skills.</p>
+      </div>
+      <div class="feature-card">
+        <h3>📝 Resume Building</h3>
+        <p>Templates, examples, and personalized guidance to create standout resumes and cover letters.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🎯 Career Webinars</h3>
+        <p>Live sessions with industry experts to help you plan and navigate your career path effectively.</p>
+      </div>
+    </div>
+
+    <a href="#" class="subscribe-btn">Subscribe Now</a>
+  </section>
+
+  <footer>
+    &copy; 2025 EduClix. Built for students, by students.
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <h3>Login to EduClix</h3>
+      <input type="text" placeholder="Username" />
+      <input type="password" placeholder="Password" />
+      <button class="close-btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

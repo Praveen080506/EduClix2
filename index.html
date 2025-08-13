@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduClix - College Resource Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"/>
+</head>
+
+<body>
+  <header>
+    <h1>EduClix</h1>
+    <nav>
+      <a href="./index.html" class="active">Home</a>
+      <a href="./resources.html">Resources</a>
+      <a href="./discussion.html">Discussion</a>
+      <a href="./premium.html">Premium</a>
+      <a href="signup.html" class="signup-btn">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Centralized Academic Resources, All in One Place</h2>
+    <p>Access notes, lab manuals, previous year papers and much more — curated by students for students.</p>
+  </section>
+
+  <section class="features" id="resources">
+    <div class="card">
+      <h3>📚 Year-wise Uploads</h3>
+      <p>Filter and find resources based on your department and semester.</p>
+    </div>
+    <div class="card">
+      <h3>⬇️ Download Tracking</h3>
+      <p>See what's popular and trending among your peers.</p>
+    </div>
+    <div class="card">
+      <h3>👍 Upvotes & Feedback</h3>
+      <p>Rate resources to help others find the best content quickly.</p>
+    </div>
+    <div class="card">
+      <h3>💬 Discussion Threads</h3>
+      <p>Clear your doubts or start conversations on any subject.</p>
+    </div>
+    <div class="card">
+      <h3>👥 Role-Based Access</h3>
+      <p>Admins, Contributors, and Students all have tailored access.</p>
+    </div>
+    <div class="card">
+      <h3>🎓 Premium Resources</h3>
+      <p>Get placement materials, aptitude prep, and resume tips.</p>
+    </div>
+  </section>
+
+  <section class="cta" id="premium">
+    <h2>Ready to Join EduClix?</h2>
+    <p>Sign up now and start exploring resources tailored for your academic journey!</p>
+    <br>
+    <a href="#" id="getStartedBtn">Get Started</a>
+  </section>
+
+  <section id="discussion" style="padding:2rem; text-align:center;">
+    <h2>Discussion Forum</h2>
+    <p>Coming soon... stay tuned!</p>
+  </section>
+
+  <footer>
+    &copy; 2025 EduClix. Built for students, by students.
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <h3>Login to EduClix</h3>
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button class="close-btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

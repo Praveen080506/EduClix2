@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduClix | Discussion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <style>
+    .discussion-container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    .thread {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    .thread:hover {
+      background-color: #e3f2fd;
+    }
+    .thread h4 {
+      margin: 0 0 0.5rem;
+      font-weight: 600;
+    }
+    .thread p {
+      margin: 0;
+      color: #555;
+      font-size: 0.95rem;
+    }
+    .new-thread-btn {
+      display: inline-block;
+      margin: 1.5rem 0;
+      padding: 10px 20px;
+      background: #2563eb;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+    .new-thread-btn:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EduClix</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="discussion.html" class="active">Discussion</a>
+      <a href="premium.html">Premium</a>
+      <a href="signup.html" class="signup-btn">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="discussion-container">
+    <h2>Discussion Forum</h2>
+    <p>Join the conversation, ask questions, and collaborate with fellow students!</p>
+    <a href="#" class="new-thread-btn">+ Start New Thread</a>
+
+    <div class="thread">
+      <h4>How to prepare for the upcoming midterms?</h4>
+      <p>Started by Alice | 12 replies | Last activity: 2 hours ago</p>
+    </div>
+    <div class="thread">
+      <h4>Best resources for learning JavaScript?</h4>
+      <p>Started by Bob | 8 replies | Last activity: 1 day ago</p>
+    </div>
+    <div class="thread">
+      <h4>Tips for effective group study sessions</h4>
+      <p>Started by Carol | 5 replies | Last activity: 3 days ago</p>
+    </div>
+    <div class="thread">
+      <h4>Internship opportunities for computer science students</h4>
+      <p>Started by Dave | 20 replies | Last activity: 4 hours ago</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 EduClix. Built for students, by students.
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <h3>Login to EduClix</h3>
+      <input type="text" placeholder="Username" />
+      <input type="password" placeholder="Password" />
+      <button class="close-btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
